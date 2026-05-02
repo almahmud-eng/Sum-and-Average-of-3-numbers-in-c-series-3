@@ -1,0 +1,1 @@
+# Sum-and-Average-of-3-numbers-in-c-series-3
